@@ -31,7 +31,7 @@ func main() {
 		for lines := range linesChan {
 			fmt.Println(lines)
 		}
-		fmt.Println("Connection to ", conn.RemoteAddr(), "closed")
+		fmt.Println("Connection to", conn.RemoteAddr(), "closed")
 	}
 }
 
